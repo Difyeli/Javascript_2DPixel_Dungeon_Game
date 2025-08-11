@@ -15,8 +15,8 @@ Pixel Dungeon Wars oyunu :
 Not: Düşmanlarla savaşırken zemindeki dikenlere uzak durmayı unutmayın.
 
 # Oyun içi görseller
-Oyun içerisindeki Sıçan, Ana karakter, Boss ve oyun içi assetlerin çizimlerini ve animasyonlarını photoshop kullanarak kendim hazırladım.</br>
-Oyun içi mekan ve karakter tasarımı Hilmi Difyeli tarafından hazırlanmıştır.
+Oyun içerisindeki Sıçan, Ana karakter, Boss ve oyun içi assetlerin çizimlerini ve animasyonlarını Aseprite kullanarak kendim hazırladım.</br>
+
 
 ![prew](https://github.com/metehansozenli/Javascript_Pixel_Dungeon_Wars_Game/blob/main/prew.png)
 
